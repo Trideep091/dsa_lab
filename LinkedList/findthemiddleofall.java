@@ -47,20 +47,4 @@ public class findthemiddleofall {
         }
         return slow;
     }
-    // static Node createUsingRecusion(int i, int n) {
-    //   if (i > n) {
-    //     return null;
-    //   }
-    //   Node node = new Node();
-    //   node.val = i;
-    //   node.next = createUsingRecusion(i + 1, n);
-    //   return node;
-    // }
-    // static void printUsingRecursion(Node node) {
-    //   if (node == null) {
-    //     return ;
-    //   }
-    //   System.out.print(node.val + " ");
-    //   printUsingRecursion(node.next);
-    // }
 }
