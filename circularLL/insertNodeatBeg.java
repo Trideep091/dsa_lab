@@ -56,14 +56,14 @@ public class insertNodeatBeg {
         return head;
     }
 
-        public static void main(String[] args) {
-        Node main=createCLL();
-        main=InsertTop(main,24);
-        main=InsertEnd(main, 38);
-        Node temp=main;
-        while(temp!=null){
-            System.out.print(temp.val+"<->");
-            temp=temp.next;
-        }
-    }
+    //     public static void main(String[] args) {
+    //     Node main=createCLL();
+    //     main=InsertTop(main,24);
+    //     main=InsertEnd(main, 38);
+    //     Node temp=main;
+    //     while(temp!=null){
+    //         System.out.print(temp.val+"<->");
+    //         temp=temp.next;
+    //     }
+    // }
 }
